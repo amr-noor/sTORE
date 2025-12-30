@@ -1,0 +1,40 @@
+#cart {
+    & h1 {
+        justify-content: center;
+        margin-bottom: var(--space);
+
+        &::before,
+        &::after {
+            display: none;
+        }
+    }
+
+    & .box {
+        display: flex;
+        width: fit-content;
+
+        & .img {
+            width: 150px;
+            min-width: initial;
+        }
+
+        & .needs {
+            display: flex;
+            gap: 10px;
+            padding: 10px 0;
+
+            & .color {
+                width: 20px;
+                height: 20px;
+                border: 1px solid #fff;
+                border-radius: 50%;
+            }
+        }
+
+        & .btn {
+            margin: 0;
+            margin-left: auto;
+            background: #f00;
+        }
+    }
+}

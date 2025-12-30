@@ -1,0 +1,16 @@
+header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: var(--space);
+
+    & nav ul {
+        display: flex;
+        gap: var(--space);
+
+        & a {
+            text-decoration: none;
+            font-family: sans-serif;
+        }
+    }
+}

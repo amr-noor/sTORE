@@ -1,0 +1,258 @@
+/* fonts */
+@font-face {
+    font-family: Instrument Serif;
+    src: url(https://fonts.gstatic.com/s/instrumentserif/v5/jizBRFtNs2ka5fXjeivQ4LroWlx-6zUTjg.woff2);
+}
+
+/* rules */
+* {
+    padding: 0;
+    color: #fff;
+    font-family: Instrument Serif, serif;
+    box-sizing: border-box;
+
+    &:not([popover]) {
+        margin: 0;
+    }
+
+    &:focus {
+        outline: none;
+    }
+}
+
+:root {
+    --space: 20px;
+    --color: #000;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    background: var(--color);
+    overflow-x: clip;
+}
+
+h1,
+h2 {
+    font-weight: normal;
+}
+
+ul {
+    list-style: none;
+}
+
+/* routing */
+body:not(:has(:target)) {
+    & #landing {
+        display: block;
+        animation: fade .3s ease forwards;
+    }
+
+    & header nav a[href="#landing"] {
+        text-decoration: underline;
+    }
+}
+
+.page {
+    display: none;
+
+    &:target {
+        display: block;
+        animation: fade .3s ease forwards;
+    }
+}
+
+body:has(#landing:target) header nav a[href="#landing"],
+body:has(#products:target) header nav a[href="#products"],
+body:has(#cart:target) header nav a[href="#cart"],
+header nav a:hover {
+    text-decoration: underline;
+}
+
+/* components */
+.logo {
+    font-size: 30px;
+    font-family: sans-serif;
+    font-weight: bold;
+    text-transform: uppercase;
+    letter-spacing: -5px;
+    /* -fs / 6 */
+
+    &:first-letter {
+        font-weight: normal;
+        text-transform: lowercase;
+    }
+}
+
+.btn {
+    display: block;
+    padding: 5px;
+    margin: auto;
+    background: #fd0;
+    color: #000;
+
+    width: fit-content;
+    text-decoration: none;
+
+    font-size: medium;
+    border: none;
+    cursor: pointer;
+}
+
+.boxs {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-around;
+    gap: var(--space);
+    margin-top: 50px;
+
+    & .box {
+        width: 250px;
+        background: #333;
+
+        &[popover] {
+            height: 80vh;
+            width: min(500px, 80vw);
+        }
+
+        & .imgs {
+            display: flex;
+            gap: var(--space);
+            scroll-behavior: smooth;
+            overflow-x: auto;
+            scroll-snap-type: x mandatory;
+            scroll-marker-group: after;
+
+            &::scroll-marker-group {
+                display: flex;
+                justify-content: center;
+                margin: var(--space);
+            }
+
+            &::-webkit-scrollbar {
+                display: none;
+            }
+        }
+
+        & .img {
+            display: flex;
+            min-width: 100%;
+            aspect-ratio: 1;
+            border: 1px dashed #fff3;
+            scroll-snap-align: start;
+            scroll-snap-stop: always;
+
+            &::scroll-marker {
+                content: "";
+                width: 10px;
+                height: 10px;
+                border: 1px solid #fff;
+                border-radius: 50%;
+                margin-right: 10px;
+                transition: .5s;
+            }
+
+            &::scroll-marker:target-current {
+                background: #fff;
+                border-color: #fff;
+            }
+
+            & img {
+                height: 100%;
+                max-width: 100%;
+                margin: auto;
+                object-fit: contain;
+            }
+        }
+
+        & .content {
+            padding: var(--space);
+
+            & .price {
+                text-align: center;
+                margin: 10px 0;
+            }
+        }
+    }
+}
+
+.page section {
+    margin: 50px var(--space);
+
+    & h1 {
+        display: flex;
+        align-items: center;
+        gap: var(--space);
+        font-size: xxx-large;
+
+        &::after,
+        &::before {
+            content: "";
+            height: 5px;
+            background: #fff;
+        }
+
+        &::after {
+            flex: 1;
+        }
+
+        &::before {
+            flex: .1;
+        }
+    }
+
+    &>p {
+        font-size: large;
+        line-height: 2;
+        color: #eee;
+        text-align: justify;
+        margin: var(--space);
+
+        animation: fade linear;
+        animation-timeline: view();
+        animation-range: entry 0 cover 50%;
+    }
+}
+
+.flexable {
+    display: flex;
+    flex-wrap: wrap;
+    gap: var(--space);
+    padding: var(--space);
+
+    &>div {
+        flex: 1;
+    }
+}
+
+@keyframes fade {
+    from {
+        opacity: 0;
+    }
+
+    to {
+        opacity: 1;
+    }
+}
+
+@keyframes rotate {
+    from {
+        rotate: 0;
+    }
+
+    to {
+        rotate: 20deg;
+    }
+}
+
+@keyframes scroll {
+    from {
+        translate: -200% 0;
+    }
+
+    to {
+        translate: 100% 0;
+    }
+}

@@ -1,0 +1,183 @@
+{
+  "men": [
+    {
+      "id": 0,
+      "imgs": [
+        "https://shop.studioinnate.com/wp-content/uploads/2023/03/Modelled-Oversized-T-Shirt-Mockup-5-scaled.jpg",
+        "https://shop.studioinnate.com/wp-content/uploads/2023/03/Modelled-Oversized-T-Shirt-Mockup-3-scaled.jpg"
+      ],
+      "sizes": [
+        {"size": "XL", "colors": [
+          {"color": "fff", "num": 10},
+          {"color": "000", "num": 10}
+        ]},
+        {"size": "L", "colors": [
+          {"color": "fff", "num": 20},
+          {"color": "000", "num": 20}
+        ]},
+        {"size": "M", "colors": [
+          {"color": "fff", "num": 30},
+          {"color": "000", "num": 30}
+        ]}
+      ],
+      "name": "sTORE T-Shirt 86",
+      "disc": "A high quality oversized T-Shirt.",
+      "price": 1000
+    },
+    {
+      "id": 1,
+      "imgs": [
+        "https://shop.studioinnate.com/wp-content/uploads/2021/09/Coach-Jacket-Front-24.jpg",
+        "https://cdn.brushespack.com/wp-media-folder-brushes-pack/wp-content/uploads/2024/07/coach-jacket-mockup-8-2024073425.webp"
+      ],
+      "sizes": [
+        {"size": "XL", "colors": [
+          {"color": "f9af29", "num": 10},
+          {"color": "000", "num": 10}
+        ]},
+        {"size": "L", "colors": [
+          {"color": "f9af29", "num": 20},
+          {"color": "000", "num": 20}
+        ]},
+        {"size": "M", "colors": [
+          {"color": "000", "num": 30}
+        ]}
+      ],
+      "name": "sTORE Jacket X",
+      "disc": "A high quality worker Jacket.",
+      "price": 2000
+    },
+    {
+      "id": 2,
+      "imgs": [
+        "https://i5.walmartimages.com/seo/Njoeus-Cropped-Pants-Mens-Capri-Men-Solid-Color-Casual-Drawstring-Mouth-Hiking-Work-Outdoor-Clothing-Free-Assembly-Men-s-On-Clearance_771f16b1-7640-4985-a49f-87ae844ec39d.66ec14fac2326bc622f8f0f62c93db28.jpeg?odnHeight=768&odnWidth=768&odnBg=FFFFFF",
+        "https://i5.walmartimages.com/asr/83799e09-742c-4449-8024-7994a3576d4a.74f945334cc09cd7e4c3fdec445ca87d.jpeg?odnHeight=768&odnWidth=768&odnBg=FFFFFF"
+      ],
+      "sizes": [
+        {"size": "L", "colors": [
+          {"color": "898d83", "num": 20}
+        ]},
+        {"size": "M", "colors": [
+          {"color": "898d83", "num": 20}
+        ]},
+        {"size": "S", "colors": [
+          {"color": "898d83", "num": 10}
+        ]}
+      ],
+      "name": "sTORE Pants Car",
+      "disc": "A high quality Pants.",
+      "price": 700
+    },
+    {
+      "id": 3,
+      "imgs": [
+        "https://www.free-mockup.com/wp-content/uploads/edd/2025/06/Free-Oversized-T-Shirt-Mockup-Back-View-on-Tattooed-Man-01-600x450.jpg.webp",
+        "https://elements-resized.envatousercontent.com/elements-cover-images/3a8add49-74fe-46ce-b645-d11e2ab64f5c?w=433&cf_fit=scale-down&q=85&format=auto&s=d3ab3ec26085dd95d65abac23c6175c2d8ae1d83920a80e0f9e1beb114f5d08d"
+      ],
+      "sizes": [
+        {"size": "XL", "colors": [
+          {"color": "fff", "num": 20}
+        ]},
+        {"size": "L", "colors": [
+          {"color": "fff", "num": 30}
+        ]},
+        {"size": "M", "colors": [
+          {"color": "fff", "num": 30}
+        ]},
+        {"size": "S", "colors": [
+          {"color": "fff", "num": 10}
+        ]}
+      ],
+      "name": "sTORE T-Shirt 88",
+      "disc": "A high quality Pants.",
+      "price": 700
+    }
+  ],
+  "women": [
+    {
+      "id": 4,
+      "imgs": [
+        "https://benditomockup.com/wp-content/uploads/2023/11/Bendito_Mockup-N-Pants-03.webp",
+        "https://benditomockup.com/wp-content/uploads/2023/11/Bendito_Mockup-N-Pants-02.webp"
+      ],
+      "sizes": [
+        {"size": "L", "colors": [
+          {"color": "fff", "num": 20}
+        ]},
+        {"size": "M", "colors": [
+          {"color": "fff", "num": 30}
+        ]}
+      ],
+      "name": "sTORE Pants N",
+      "disc": "A high quality Pants.",
+      "price": 800
+    },
+    {
+      "id": 5,
+      "imgs": [
+        "https://img.freepik.com/free-photo/beautiful-blonde-girl-white-oversized-tshirt-blue-jeans-posing-gray-background_89887-899.jpg?semt=ais_hybrid&w=740&q=80",
+        "https://img.freepik.com/free-photo/beautiful-blonde-girl-white-oversized-tshirt-blue-jeans-posing-gray-background_89887-937.jpg?w=740",
+        "https://img.freepik.com/free-photo/beautiful-blonde-girl-white-oversized-tshirt-blue-jeans-posing-gray-background_89887-908.jpg?semt=ais_hybrid&w=740&q=80"
+      ],
+      "sizes": [
+        {"size": "L", "colors": [
+          {"color": "fff", "num": 20}
+        ]},
+        {"size": "M", "colors": [
+          {"color": "fff", "num": 30}
+        ]},
+        {"size": "S", "colors": [
+          {"color": "fff", "num": 30}
+        ]}
+      ],
+      "name": "sTORE T-Shirt 3",
+      "disc": "A high quality oversized T-Shirt.",
+      "price": 800
+    },
+    {
+      "id": 6,
+      "imgs": [
+        "https://img.kwcdn.com/product/fancy/56a6b405-92eb-49d3-8a5f-522a8f889a90.jpg?imageMogr2/auto-orient%7CimageView2/2/w/800/q/70/format/webp",
+        "https://m.media-amazon.com/images/I/614KsPO9vEL._AC_UY1000_.jpg"
+      ],
+      "sizes": [
+        {"size": "L", "colors": [
+          {"color": "eeebe3", "num": 20},
+          {"color": "788067", "num": 20}
+        ]},
+        {"size": "M", "colors": [
+          {"color": "eeebe3", "num": 30},
+          {"color": "788067", "num": 30}
+        ]},
+        {"size": "S", "colors": [
+          {"color": "eeebe3", "num": 30},
+          {"color": "788067", "num": 30}
+        ]}
+      ],
+      "name": "sTORE Skirt",
+      "disc": "A high quality ruffle maxi Skirt.",
+      "price": 800
+    },
+    {
+      "id": 7,
+      "imgs": [
+        "https://img.freepik.com/free-photo/full-shot-smiley-woman-posing-outdoors_23-2150360988.jpg?semt=ais_hybrid&w=740&q=80",
+        "https://img.freepik.com/free-photo/full-shot-smiley-woman-posing-outdoors_23-2150361019.jpg?semt=ais_hybrid&w=740&q=80"
+      ],
+      "sizes": [
+        {"size": "L", "colors": [
+          {"color": "44699e", "num": 20}
+        ]},
+        {"size": "M", "colors": [
+          {"color": "44699e", "num": 30}
+        ]},
+        {"size": "S", "colors": [
+          {"color": "44699e", "num": 30}
+        ]}
+      ],
+      "name": "sTORE Pants Sky",
+      "disc": "A high quality oversized Pants.",
+      "price": 1000
+    }
+  ]
+}
