@@ -74,10 +74,10 @@ const Landing = () => <div className="page" id="landing">
         <h1>Why sTORE</h1>
         <p>For the best material qualities.</p>
         <div className="mats">
-            <img src="https://www.bangtextile.com/Content/upload/2019447945/201901291323147783337.jpg" alt="leather" />
-            <img src="https://m.media-amazon.com/images/I/61cWFyhzNPL._AC_SL1500_.jpg" alt="cotton" />
-            <img src="https://thefabriccounter.ie/cdn/shop/products/dutchess-satin-baby-pink-512287_800x.jpg?v=1638334861" alt="silk" />
-            <img src="https://classicfabrics.nl/static/media//diagonal-twill-wool-bronze-1.jpg" alt="wool" />
+            <img src="./src/assets/leather.webp" alt="leather" />
+            <img src="./src/assets/cotton.webp" alt="cotton" />
+            <img src="./src/assets/silk.webp" alt="silk" />
+            <img src="./src/assets/wool.webp" alt="wool" />
         </div>
         <p>For the best prices.
             <br />For the free and fast delivery.
@@ -100,7 +100,7 @@ const Landing = () => <div className="page" id="landing">
                 <h2>24/7 support.</h2>
                 <ul>
                     <li><a href="mailto:">support@store.store</a></li>
-                    <li><a href="tel:">1987</a></li>
+                    <li><a href="tel:">0000</a></li>
                 </ul>
             </div>
         </div>

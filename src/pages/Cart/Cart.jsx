@@ -12,7 +12,7 @@ const Cart = props => <div className="page" id="cart">
 
                 return <div className="box" key={i}>
                     <div className="img">
-                        <img src={item?.imgs[0]} alt="Image" />
+                        <img src={item?.imgs[0]} alt="Image" loading="lazy" />
                     </div>
                     <div className="content">
                         <h2>{item?.name}</h2>

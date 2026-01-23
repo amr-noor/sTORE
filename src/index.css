@@ -1,6 +1,7 @@
 /* fonts */
 @font-face {
     font-family: Instrument Serif;
+    font-display: swap;
     src: url(https://fonts.gstatic.com/s/instrumentserif/v5/jizBRFtNs2ka5fXjeivQ4LroWlx-6zUTjg.woff2);
 }
 

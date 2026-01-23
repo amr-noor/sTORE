@@ -3,7 +3,7 @@
     position: relative;
     height: 100vh;
     background: var(--color);
-    background-image: url(../../assets/hero.gif);
+    background-image: url(../../assets/hero.webp);
     /* https://64.media.tumblr.com/1972a18bebff1d80af4e8f25f3325f16/tumblr_o6tkwjAGsQ1smqdb1o1_400.gif */
     background-size: cover;
     margin: 0;
@@ -41,14 +41,15 @@
 }
 
 /* best seller */
-#landing .best {
-    box-shadow: inset 0 0 200px #000;
-    background: url(../../assets/best.jpg);
-    /* https://images.steamusercontent.com/ugc/2441595099897276901/7C6ECCF699397B15C127F5A3C3F98EDE89AAD0C2/ */
-    background-size: cover;
-    background-attachment: fixed;
 
-    @media (width >=767px) {
+
+@media (width >=767px) {
+    #landing .best {
+        box-shadow: inset 0 0 200px #000;
+        background: url(../../assets/best.webp);
+        /* https://images.steamusercontent.com/ugc/2441595099897276901/7C6ECCF699397B15C127F5A3C3F98EDE89AAD0C2/ */
+        background-size: cover;
+        background-attachment: fixed;
         height: 400vh;
 
         & .boxs {

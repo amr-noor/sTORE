@@ -10,7 +10,7 @@ const Product = props => {
     return <>
         <div className="box">
             <div className="img">
-                <img src={props.data.imgs[0]} alt="Image" />
+                <img src={props.data.imgs[0]} alt="Image" loading="lazy" />
             </div>
             <div className="content">
                 <h2>{props.data.name}</h2>
@@ -19,12 +19,10 @@ const Product = props => {
             </div>
         </div>
         <div className="box" id={props.data.id} popover="">
-            <button className="back" popovertarget={props.data.id}>
-                <i class="fa-solid fa-backward"></i>
-            </button>
+            <button className="back" popovertarget={props.data.id}>&#8810;</button>
             <div className="imgs">{
                 props.data.imgs.map((img, i) => <div className="img" key={i}>
-                    <img src={img} alt="image" key={i} />
+                    <img src={img} alt="image" loading="lazy" key={i} />
                 </div>)
             }</div>
             <div className="content">

@@ -32,12 +32,12 @@
       ],
       "sizes": [
         {"size": "XL", "colors": [
-          {"color": "f9af29", "num": 10},
-          {"color": "000", "num": 10}
+          {"color": "000", "num": 10},
+          {"color": "f9af29", "num": 10}
         ]},
         {"size": "L", "colors": [
-          {"color": "f9af29", "num": 20},
-          {"color": "000", "num": 20}
+          {"color": "000", "num": 20},
+          {"color": "f9af29", "num": 20}
         ]},
         {"size": "M", "colors": [
           {"color": "000", "num": 30}
